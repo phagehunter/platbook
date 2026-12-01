@@ -7,8 +7,15 @@
 		$props();
 
 	const full = $derived(title ? `${title} | ${SITE.name}` : `${SITE.name}: ${SITE.subject}`);
-	// The published address is not set yet. Without it there is no canonical link to give.
-	const canonical = $derived(SITE.url ? `${SITE.url}${page.url.pathname}` : '');
+	// The published site lives in a folder, and `url` already ends with that folder. A page's path
+	// starts with it too on the published site, and has no folder in local work.
+	const folder = SITE.url ? new URL(SITE.url).pathname.replace(/\/$/, '') : '';
+	const path = $derived(
+		folder && page.url.pathname.startsWith(`${folder}/`)
+			? page.url.pathname.slice(folder.length)
+			: page.url.pathname
+	);
+	const canonical = $derived(SITE.url ? `${SITE.url}${path}` : '');
 </script>
 
 <svelte:head>

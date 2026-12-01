@@ -1,8 +1,8 @@
 # Platbook
 
-A map of where the United States agricultural system operates, built for undergraduate teaching. It shows farms by county, feeding operations, plants, freight, ports, stores, and markets, all drawn from public records. The name comes from the county plat books that mapped rural land. The publishing address is not decided yet.
+A map of where the United States agricultural system operates, built for undergraduate teaching. It shows farms by county, feeding operations, plants, freight, ports, stores, and markets, all drawn from public records. The name comes from the county plat books that mapped rural land.
 
-This is an unpublished prototype. Nothing here has been released.
+The site is at https://curtishoffmann.com/platbook/. It is a prototype, and no version has been released.
 
 ## What is in it
 
@@ -69,6 +69,6 @@ Some raw files are too large for the repository, some agencies refuse automated 
 - Text, documents, and the data files that the pipeline builds: Creative Commons Attribution 4.0, described in `LICENSE-CONTENT.md`.
 - Source files in `data/raw/`: the terms of each publisher. `data/sources.json` and the Sources page name them, and most are public domain works of the United States government.
 
-## Before publishing
+## Publishing
 
-- Set `url` in `src/lib/config/site.ts`. Until then the sitemap is written empty and pages carry no canonical link.
+The site is published at https://curtishoffmann.com/platbook/ by GitHub Pages. Every push to `main` runs `.github/workflows/deploy-pages.yml`, which builds the site with `BASE_PATH=/platbook` and uploads the `build/` folder. The address itself is set as `url` in `src/lib/config/site.ts`, and the sitemap and canonical links are built from it.
