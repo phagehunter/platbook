@@ -1,0 +1,2 @@
+754e171fabbeaacd1cbebe9af65c8497fd85cff7ca08de3bd87bd0d7d07b5aa5  Biodiesel_Plants_US_EIA.zip
+a342f4af270f48d8512ad18e393eee65394f831cc045044d85790cfae77f829c  Ethanol_Plants_US_EIA.zip

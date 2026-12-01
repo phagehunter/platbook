@@ -1,0 +1,9 @@
+{
+  "layerUrl": "https://services2.arcgis.com/kNS2ppBA4rwAQQZy/arcgis/rest/services/MO_NPDES_Animal_Feeding_Operations/FeatureServer/0",
+  "where": "1=1",
+  "name": "MO_NPDES_Animal_Feeding_Operations",
+  "count": 866,
+  "got": 866,
+  "retrieved": "2026-11-24T05:25:13.183Z",
+  "lastEdit": 1619787857915
+}

@@ -1,0 +1,43 @@
+{
+ "bonded_packers": {
+  "no ZIP or city match": 2,
+  "placed": 320
+ },
+ "farm_gas": {
+  "no county match": 20,
+  "placed": 270
+ },
+ "hatcheries": {
+  "entries not read": 7,
+  "no ZIP or city match": 0,
+  "placed": 310
+ },
+ "livestock_markets": {
+  "no city match": 50,
+  "placed": 1111
+ },
+ "milk_plants": {
+  "no city match": 47,
+  "placed": 593
+ },
+ "milk_stations": {
+  "no city match": 0,
+  "placed": 51
+ },
+ "poultry_dealers": {
+  "no ZIP or city match": 0,
+  "placed": 117
+ },
+ "shellfish_packers": {
+  "no city match": 54,
+  "placed": 227
+ },
+ "shellfish_reshippers": {
+  "no city match": 50,
+  "placed": 598
+ },
+ "shellstock_shippers": {
+  "no city match": 216,
+  "placed": 1408
+ }
+}

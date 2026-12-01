@@ -1,0 +1,9 @@
+{
+  "layerUrl": "https://gisagoegle.state.mi.us/arcgis/rest/services/EGLE/ConcentratedAnimalFeedingOperations/FeatureServer/0",
+  "where": "1=1",
+  "name": "ConcentratedAnimalFeedingOperations2024",
+  "count": 272,
+  "got": 272,
+  "retrieved": "2026-11-24T05:25:09.899Z",
+  "lastEdit": null
+}

@@ -1,0 +1,66 @@
+node_modules
+
+# Output
+.output
+.vercel
+.netlify
+.wrangler
+/.svelte-kit
+/build
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+!.env.example
+!.env.test
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Project
+.backups/
+data/raw/**/*.zip
+data/raw/**/*.gdb
+*.log
+
+# Large raw downloads (rebuilt by the fetch scripts; too large for GitHub)
+data/raw/nass/*.gz
+data/raw/**/*.part*
+data/processed/nass_county_census.tsv
+data/raw/faf/zones/
+data/processed/geojson/faf_zones.geojson
+
+# Census port trade files (rebuilt by scripts/fetch/census-port-files.py)
+data/raw/census-trade/*.ZIP
+
+# Raw files that name people or their contact details. They are public records, but this
+# repository does not republish them. Checksums beside them record what was used.
+data/raw/dol/*.xlsx
+data/raw/state-permits/*.ndjson
+data/raw/state-iowa/
+
+# Large files that the fetch and build scripts recreate
+data/raw/snap/snap_retailers.ndjson
+data/processed/geojson/snap_retailers.geojson
+
+# Working records kept in the project folder and out of the repository
+*-session-log.md
+docs/2026-09-24-concept-and-decisions.md
+docs/*-copy-audit-*.md
+docs/*-unslop-review.md
+docs/*-ux-ui-audit.md
+
+# Raw files received 2026-12-01 that name people, are very large, or carry use limits
+data/raw/aphis/
+data/raw/ams-ps/*.xlsx
+data/raw/npip/
+data/raw/epa-efom/
+# The shellfish shippers list ends with pages of officials' phone numbers and email addresses
+data/raw/fda-icssl/*.pdf
+# The milk shippers lists end the same way
+data/raw/fda-ims/*.pdf

@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Content-Type: application/x-zip-compressed
+Last-Modified: Thu, 03 Feb 2022 19:31:26 GMT
+Accept-Ranges: bytes
+ETag: "07b56a23419d81:0"
+Server: Microsoft-IIS/10.0
+X-Powered-By: ASP.NET
+Strict-Transport-Security: max-age=31536000
+Content-Length: 12169
+Date: Wed, 23 Sep 2026 18:42:24 GMT
+Connection: keep-alive
+Alt-Svc: h3=":443"; ma=93600
+

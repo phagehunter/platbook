@@ -1,0 +1,9 @@
+{
+  "layerUrl": "https://services2.arcgis.com/kCu40SDxsCGcuUWO/arcgis/rest/services/Animal_Feed_Operation_Permits_(View)/FeatureServer/0",
+  "where": "1=1",
+  "name": "Animal_Feed_Operation_Permits_points",
+  "count": 2479,
+  "got": 2479,
+  "retrieved": "2026-11-24T05:25:07.651Z",
+  "lastEdit": 1704403710894
+}

@@ -1,0 +1,35 @@
+name: Suggest a correction
+description: Report a wrong location, a closed site, a wrong figure, or a missing record.
+title: 'Correction: '
+labels: ['correction', 'needs review']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The map is built from public records. A person reads each report and checks it against a public record before anything changes. This report is public. Leave out private information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Where it can be checked (optional)
+      description: A government record, a company filing, or a news report with a date.
+    validations:
+      required: false
+  - type: input
+    id: record
+    attributes:
+      label: What the report is about (optional)
+      description: A plant, a port, a county, a page, or a dataset. Filled in when the report starts from the map.
+    validations:
+      required: false
+  - type: input
+    id: link
+    attributes:
+      label: Link to the record on the map (optional)
+    validations:
+      required: false

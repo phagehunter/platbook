@@ -1,0 +1,118 @@
+[{"port_code":"0101","port_name":"Portland","state":"Maine","border":"US-Canada Border","latitude":"43.659444","longitude":"-70.243056","latest":"2018-10-01T00:00:00.000"}
+,{"port_code":"0103","port_name":"Eastport","state":"Maine","border":"US-Canada Border","latitude":"44.8594395785","longitude":"-66.98007566","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0104","port_name":"Jackman","state":"Maine","border":"US-Canada Border","latitude":"45.805661","longitude":"-70.396722","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0105","port_name":"Vanceboro","state":"Maine","border":"US-Canada Border","latitude":"45.568761","longitude":"-67.428541","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0106","port_name":"Houlton","state":"Maine","border":"US-Canada Border","latitude":"46.134879","longitude":"-67.781288","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0107","port_name":"Fort Fairfield","state":"Maine","border":"US-Canada Border","latitude":"46.765323","longitude":"-67.789471","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0108","port_name":"Van Buren","state":"Maine","border":"US-Canada Border","latitude":"47.159645","longitude":"-67.930799","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0109","port_name":"Madawaska","state":"Maine","border":"US-Canada Border","latitude":"47.360052","longitude":"-68.328684","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0110","port_name":"Fort Kent","state":"Maine","border":"US-Canada Border","latitude":"47.249206","longitude":"-68.603918","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0112","port_name":"Bar Harbor","state":"Maine","border":"US-Canada Border","latitude":"44.399722","longitude":"-68.224722","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0115","port_name":"Calais","state":"Maine","border":"US-Canada Border","latitude":"45.188548","longitude":"-67.275381","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0118","port_name":"Limestone","state":"Maine","border":"US-Canada Border","latitude":"46.924555","longitude":"-67.789597","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0127","port_name":"Bridgewater","state":"Maine","border":"US-Canada Border","latitude":"46.450335","longitude":"-67.78484","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0203","port_name":"Richford","state":"Vermont","border":"US-Canada Border","latitude":"45.01174","longitude":"-72.588559","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0206","port_name":"Beecher Falls","state":"Vermont","border":"US-Canada Border","latitude":"45.013411","longitude":"-71.505309","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0209","port_name":"Derby Line","state":"Vermont","border":"US-Canada Border","latitude":"45.005739","longitude":"-72.099279","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0211","port_name":"Norton","state":"Vermont","border":"US-Canada Border","latitude":"45.010771","longitude":"-71.793219","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0212","port_name":"Highgate Springs","state":"Vermont","border":"US-Canada Border","latitude":"45.015414","longitude":"-73.085037","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0701","port_name":"Ogdensburg","state":"New York","border":"US-Canada Border","latitude":"44.7330898624","longitude":"-75.4577501759","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0704","port_name":"Massena","state":"New York","border":"US-Canada Border","latitude":"44.990556","longitude":"-74.739722","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0706","port_name":"Cape Vincent","state":"New York","border":"US-Canada Border","latitude":"44.134917","longitude":"-76.352489","latest":"2024-10-01T00:00:00.000"}
+,{"port_code":"0708","port_name":"Alexandria Bay","state":"New York","border":"US-Canada Border","latitude":"44.347229","longitude":"-75.983592","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0712","port_name":"Champlain Rouses Point","state":"New York","border":"US-Canada Border","latitude":"45.0088325953","longitude":"-73.4526634854","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0715","port_name":"Trout River","state":"New York","border":"US-Canada Border","latitude":"44.992058","longitude":"-74.308172","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"0901","port_name":"Buffalo Niagara Falls","state":"New York","border":"US-Canada Border","latitude":"43.09549","longitude":"-79.055847","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2301","port_name":"Brownsville","state":"Texas","border":"US-Mexico Border","latitude":"25.95155","longitude":"-97.40067","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2302","port_name":"Del Rio","state":"Texas","border":"US-Mexico Border","latitude":"29.326784","longitude":"-100.927612","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2303","port_name":"Eagle Pass","state":"Texas","border":"US-Mexico Border","latitude":"28.705483","longitude":"-100.511977","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2304","port_name":"Laredo","state":"Texas","border":"US-Mexico Border","latitude":"27.499561","longitude":"-99.507412","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2305","port_name":"Hidalgo","state":"Texas","border":"US-Mexico Border","latitude":"26.095032","longitude":"-98.271092","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2307","port_name":"Rio Grande City","state":"Texas","border":"US-Mexico Border","latitude":"26.365761","longitude":"-98.802513","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2309","port_name":"Progreso","state":"Texas","border":"US-Mexico Border","latitude":"26.062133","longitude":"-97.949958","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2310","port_name":"Roma","state":"Texas","border":"US-Mexico Border","latitude":"26.403928","longitude":"-99.018981","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2401","port_name":"Ysleta","state":"Texas","border":"US-Mexico Border","latitude":"31.6731261376859","longitude":"-106.335449846028","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2402","port_name":"El Paso","state":"Texas","border":"US-Mexico Border","latitude":"31.764363","longitude":"-106.451188","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2403","port_name":"Presidio","state":"Texas","border":"US-Mexico Border","latitude":"29.561827","longitude":"-104.394907","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2404","port_name":"Tornillo","state":"Texas","border":"US-Mexico Border","latitude":"31.435334","longitude":"-106.142669","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2406","port_name":"Columbus","state":"New Mexico","border":"US-Mexico Border","latitude":"31.783742","longitude":"-107.627948","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2408","port_name":"Santa Teresa","state":"New Mexico","border":"US-Mexico Border","latitude":"31.783939","longitude":"-106.679437","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2410","port_name":"Boquillas","state":"Texas","border":"US-Mexico Border","latitude":"29.190074","longitude":"-102.946705","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2502","port_name":"Andrade","state":"California","border":"US-Mexico Border","latitude":"32.718143","longitude":"-114.72832","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2503","port_name":"Calexico","state":"California","border":"US-Mexico Border","latitude":"32.673389","longitude":"-115.388018","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2504","port_name":"San Ysidro","state":"California","border":"US-Mexico Border","latitude":"32.542528","longitude":"-117.028761","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2505","port_name":"Tecate","state":"California","border":"US-Mexico Border","latitude":"32.576428","longitude":"-116.626216","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2506","port_name":"Otay Mesa","state":"California","border":"US-Mexico Border","latitude":"32.55033","longitude":"-116.938538","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2507","port_name":"Calexico East","state":"California","border":"US-Mexico Border","latitude":"32.673389","longitude":"-115.388018","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2582","port_name":"Cross Border Xpress","state":"California","border":"US-Mexico Border","latitude":"32.54834","longitude":"-116.974462","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2601","port_name":"Douglas","state":"Arizona","border":"US-Mexico Border","latitude":"31.334043","longitude":"-109.560344","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2602","port_name":"Lukeville","state":"Arizona","border":"US-Mexico Border","latitude":"31.880195","longitude":"-112.817077","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2603","port_name":"Naco","state":"Arizona","border":"US-Mexico Border","latitude":"31.334084","longitude":"-109.948413","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2604","port_name":"Nogales","state":"Arizona","border":"US-Mexico Border","latitude":"31.332839","longitude":"-110.942516","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2606","port_name":"Sasabe","state":"Arizona","border":"US-Mexico Border","latitude":"31.483039","longitude":"-111.544363","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"2608","port_name":"San Luis","state":"Arizona","border":"US-Mexico Border","latitude":"32.485","longitude":"-114.7822222","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3004","port_name":"Blaine","state":"Washington","border":"US-Canada Border","latitude":"48.994045","longitude":"-122.748884","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3007","port_name":"Port Angeles","state":"Washington","border":"US-Canada Border","latitude":"48.121858","longitude":"-123.430694","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3009","port_name":"Sumas","state":"Washington","border":"US-Canada Border","latitude":"49.002388","longitude":"-122.264805","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3010","port_name":"Anacortes","state":"Washington","border":"US-Canada Border","latitude":"48.49617","longitude":"-122.59953","latest":"2019-12-01T00:00:00.000"}
+,{"port_code":"3011","port_name":"Nighthawk","state":"Washington","border":"US-Canada Border","latitude":"49.000144","longitude":"-119.67103","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3012","port_name":"Danville","state":"Washington","border":"US-Canada Border","latitude":"49.000083","longitude":"-118.503722","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3013","port_name":"Ferry","state":"Washington","border":"US-Canada Border","latitude":"49.000083","longitude":"-118.761166","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3014","port_name":"Friday Harbor","state":"Washington","border":"US-Canada Border","latitude":"48.534485","longitude":"-123.016484","latest":"2019-12-01T00:00:00.000"}
+,{"port_code":"3015","port_name":"Boundary","state":"Washington","border":"US-Canada Border","latitude":"49.00075","longitude":"-117.627583","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3016","port_name":"Laurier","state":"Washington","border":"US-Canada Border","latitude":"49.000083","longitude":"-118.223777","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3017","port_name":"Point Roberts","state":"Washington","border":"US-Canada Border","latitude":"49.0020555547","longitude":"-123.068055556","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3019","port_name":"Oroville","state":"Washington","border":"US-Canada Border","latitude":"49.000083","longitude":"-119.461833","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3020","port_name":"Frontier","state":"Washington","border":"US-Canada Border","latitude":"49.0005","longitude":"-117.831527","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3023","port_name":"Kenneth G Ward","state":"Washington","border":"US-Canada Border","latitude":"49.002277","longitude":"-122.485027","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3025","port_name":"Metaline Falls","state":"Washington","border":"US-Canada Border","latitude":"48.999972","longitude":"-117.299444","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3102","port_name":"Ketchikan","state":"Alaska","border":"US-Canada Border","latitude":"55.34208","longitude":"-131.647804","latest":"2023-01-01T00:00:00.000"}
+,{"port_code":"3103","port_name":"Skagway","state":"Alaska","border":"US-Canada Border","latitude":"59.629722","longitude":"-135.164444","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3104","port_name":"Alcan","state":"Alaska","border":"US-Canada Border","latitude":"62.614961","longitude":"-141.001444","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3106","port_name":"Dalton Cache","state":"Alaska","border":"US-Canada Border","latitude":"59.450556","longitude":"-136.361944","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3301","port_name":"Raymond","state":"Montana","border":"US-Canada Border","latitude":"48.999194","longitude":"-104.574333","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3302","port_name":"Eastport","state":"Idaho","border":"US-Canada Border","latitude":"49.000555","longitude":"-116.181027","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3306","port_name":"Turner","state":"Montana","border":"US-Canada Border","latitude":"48.999527","longitude":"-108.387916","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3308","port_name":"Porthill","state":"Idaho","border":"US-Canada Border","latitude":"48.999861","longitude":"-116.49925","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3309","port_name":"Scobey","state":"Montana","border":"US-Canada Border","latitude":"48.999527","longitude":"-105.407638","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3310","port_name":"Sweetgrass","state":"Montana","border":"US-Canada Border","latitude":"48.998388","longitude":"-111.959611","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3312","port_name":"Whitetail","state":"Montana","border":"US-Canada Border","latitude":"48.999347","longitude":"-105.162324","latest":"2013-12-01T00:00:00.000"}
+,{"port_code":"3315","port_name":"Chief Mountain Mt Poe","border":"US-Canada Border","latest":"2026-09-01T00:00:00.000"}
+,{"port_code":"3316","port_name":"Piegan","state":"Montana","border":"US-Canada Border","latitude":"48.998083","longitude":"-113.378777","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3317","port_name":"Opheim","state":"Montana","border":"US-Canada Border","latitude":"48.999527","longitude":"-106.377583","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3318","port_name":"Roosville","state":"Montana","border":"US-Canada Border","latitude":"48.999638","longitude":"-115.056027","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3319","port_name":"Morgan","state":"Montana","border":"US-Canada Border","latitude":"48.999829","longitude":"-107.831819","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3321","port_name":"Whitlash","state":"Montana","border":"US-Canada Border","latitude":"48.99725","longitude":"-111.257916","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3322","port_name":"Del Bonita","state":"Montana","border":"US-Canada Border","latitude":"48.998555","longitude":"-112.78825","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3323","port_name":"Wildhorse","state":"Montana","border":"US-Canada Border","latitude":"48.999361","longitude":"-110.215083","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3325","port_name":"Willow Creek","state":"Montana","border":"US-Canada Border","latitude":"48.999972","longitude":"-109.731333","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3401","port_name":"Pembina","state":"North Dakota","border":"US-Canada Border","latitude":"49.000453","longitude":"-97.237036","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3402","port_name":"Noyes","state":"Minnesota","border":"US-Canada Border","latitude":"49.000171","longitude":"-97.206601","latest":"2010-12-01T00:00:00.000"}
+,{"port_code":"3403","port_name":"Portal","state":"North Dakota","border":"US-Canada Border","latitude":"48.998944","longitude":"-102.551944","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3404","port_name":"Neche","state":"North Dakota","border":"US-Canada Border","latitude":"49.000527","longitude":"-97.557333","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3405","port_name":"St John","state":"North Dakota","border":"US-Canada Border","latitude":"48.999277","longitude":"-99.659111","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3406","port_name":"Northgate","state":"North Dakota","border":"US-Canada Border","latitude":"48.998833","longitude":"-102.27475","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3407","port_name":"Walhalla","state":"North Dakota","border":"US-Canada Border","latitude":"49.000472","longitude":"-97.908416","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3408","port_name":"Hannah","state":"North Dakota","border":"US-Canada Border","latitude":"49.000138","longitude":"-98.693777","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3409","port_name":"Sarles","state":"North Dakota","border":"US-Canada Border","latitude":"49.000027","longitude":"-98.938361","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3410","port_name":"Ambrose","state":"North Dakota","border":"US-Canada Border","latitude":"48.999305","longitude":"-103.486555","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3413","port_name":"Antler","state":"North Dakota","border":"US-Canada Border","latitude":"48.999472","longitude":"-101.296055","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3414","port_name":"Sherwood","state":"North Dakota","border":"US-Canada Border","latitude":"48.999305","longitude":"-101.627527","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3415","port_name":"Hansboro","state":"North Dakota","border":"US-Canada Border","latitude":"48.999583","longitude":"-99.346527","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3416","port_name":"Maida","state":"North Dakota","border":"US-Canada Border","latitude":"49.00025","longitude":"-98.36525","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3417","port_name":"Fortuna","state":"North Dakota","border":"US-Canada Border","latitude":"48.999555","longitude":"-103.80925","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3419","port_name":"Westhope","state":"North Dakota","border":"US-Canada Border","latitude":"48.999611","longitude":"-101.017277","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3420","port_name":"Noonan","state":"North Dakota","border":"US-Canada Border","latitude":"48.999333","longitude":"-103.004361","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3421","port_name":"Carbury","state":"North Dakota","border":"US-Canada Border","latitude":"48.999416","longitude":"-100.555805","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3422","port_name":"Dunseith","state":"North Dakota","border":"US-Canada Border","latitude":"48.999277","longitude":"-100.052166","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3423","port_name":"Warroad","state":"Minnesota","border":"US-Canada Border","latitude":"48.999","longitude":"-95.376555","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3424","port_name":"Baudette","state":"Minnesota","border":"US-Canada Border","latitude":"48.719109","longitude":"-94.590467","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3425","port_name":"Pinecreek","state":"Minnesota","border":"US-Canada Border","latitude":"48.999916","longitude":"-95.977694","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3426","port_name":"Roseau","state":"Minnesota","border":"US-Canada Border","latitude":"48.999538","longitude":"-95.766469","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3430","port_name":"Lancaster","state":"Minnesota","border":"US-Canada Border","latitude":"49.000194","longitude":"-96.800527","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3604","port_name":"International Falls","state":"Minnesota","border":"US-Canada Border","latitude":"48.6078","longitude":"-93.401355","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3613","port_name":"Grand Portage","state":"Minnesota","border":"US-Canada Border","latitude":"48.001427","longitude":"-89.58515","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3801","port_name":"Detroit","state":"Michigan","border":"US-Canada Border","latitude":"42.331685","longitude":"-83.047924","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3802","port_name":"Port Huron","state":"Michigan","border":"US-Canada Border","latitude":"42.998611","longitude":"-82.423611","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3803","port_name":"Sault Sainte Marie","state":"Michigan","border":"US-Canada Border","latitude":"46.508611","longitude":"-84.360833","latest":"2026-10-01T00:00:00.000"}
+,{"port_code":"3814","port_name":"Algonac","state":"Michigan","border":"US-Canada Border","latitude":"42.6183","longitude":"-82.5311","latest":"2026-10-01T00:00:00.000"}]

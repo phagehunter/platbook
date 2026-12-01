@@ -1,0 +1,9 @@
+{
+  "layerUrl": "https://services1.arcgis.com/RLQu0rK7h4kbsBq5/arcgis/rest/services/snap_retailer_location_data/FeatureServer/0",
+  "where": "1=1",
+  "name": "snap_retailer_location_data",
+  "count": 247274,
+  "got": 247274,
+  "retrieved": "2026-11-24T05:28:52.659Z",
+  "lastEdit": 1795462640435
+}

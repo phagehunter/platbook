@@ -1,0 +1,117 @@
+/* Scan only src/ for class names. Without this, Tailwind reads every file in the project,
+   including the raw data downloads, and reloads the page whenever one of them changes. */
+@import 'tailwindcss' source(none);
+@source '../';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+/*
+  Design tokens. Documentary tone: near-black canvas so a dense national point map reads
+  like a night satellite image, warm off-white type, one accent per stage (see stages.ts).
+*/
+@theme {
+	--font-sans:
+		'Public Sans Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+		'Helvetica Neue', Arial, sans-serif;
+	--font-serif: 'Source Serif 4', ui-serif, Georgia, 'Times New Roman', serif;
+	--font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+	--color-canvas: #0b0f14;
+	--color-surface: #121820;
+	--color-surface-2: #1a222c;
+	--color-line: #263241;
+	--color-ink: #f2efe9;
+	--color-ink-muted: #a8b0ba;
+	/* light enough for small captions to pass 4.5:1 on the canvas, surface, and surface-2 */
+	--color-ink-faint: #8792a0;
+	--color-accent: #fbbf24;
+
+	--color-stage-inputs: #2dd4bf;
+	--color-stage-production: #a3e635;
+	--color-stage-aggregation: #fbbf24;
+	--color-stage-transformation: #f87171;
+	--color-stage-byproducts: #c084fc;
+	--color-stage-distribution: #60a5fa;
+	--color-stage-enduse: #f472b6;
+	--color-stage-people: #e7e5e4;
+
+	/* Corners are nearly square, like the ruled sheets of a plat book. */
+	--radius-xs: 1px;
+	--radius-sm: 1px;
+	--radius-md: 2px;
+	--radius-lg: 3px;
+	--radius-xl: 3px;
+	--radius-card: 3px;
+	--shadow-panel: 0 10px 30px rgb(0 0 0 / 0.45);
+}
+
+/* The parts the browser draws are set from the same palette as the rest. */
+html {
+	color-scheme: dark;
+	scrollbar-color: var(--color-line) transparent;
+	scrollbar-width: thin;
+	caret-color: var(--color-accent);
+}
+::selection {
+	background: color-mix(in srgb, var(--color-accent) 32%, transparent);
+	color: var(--color-ink);
+}
+/* the clear button of a search field, drawn as the same ruled cross as the panels' close button */
+input[type='search']::-webkit-search-cancel-button {
+	appearance: none;
+	width: 0.875rem;
+	height: 0.875rem;
+	cursor: pointer;
+	background: var(--color-ink-muted);
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='square'%3E%3Cpath d='M4 4l8 8M12 4l-8 8'/%3E%3C/svg%3E")
+		center / contain no-repeat;
+}
+
+html,
+body {
+	height: 100%;
+	background: var(--color-canvas);
+	color: var(--color-ink);
+	font-family: var(--font-sans);
+	-webkit-font-smoothing: antialiased;
+}
+
+/* One visible focus mark for links, buttons, and disclosure rows reached by keyboard. Form fields
+   keep the ring the forms plugin gives them. */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+	outline: 2px solid var(--color-accent);
+	outline-offset: 2px;
+	border-radius: 2px;
+}
+
+/* MapLibre control restyle to match the canvas */
+.maplibregl-ctrl-group {
+	background: var(--color-surface) !important;
+	border: 1px solid var(--color-line);
+	border-radius: 3px !important;
+	box-shadow: var(--shadow-panel) !important;
+}
+.maplibregl-ctrl-group button {
+	filter: invert(0.9);
+}
+.maplibregl-ctrl-attrib {
+	background: rgb(11 15 20 / 0.7) !important;
+	color: var(--color-ink-muted) !important;
+	font-size: 11px;
+}
+.maplibregl-ctrl-attrib a {
+	color: var(--color-ink-muted) !important;
+}
+
+/* Phones: lift the map's own controls clear of the year bar */
+@media (max-width: 639px) {
+	.maplibregl-ctrl-bottom-right {
+		bottom: 9.5rem;
+	}
+	.maplibregl-ctrl-bottom-right .maplibregl-ctrl-group,
+	.maplibregl-ctrl-bottom-right .maplibregl-ctrl-scale {
+		display: none;
+	}
+}

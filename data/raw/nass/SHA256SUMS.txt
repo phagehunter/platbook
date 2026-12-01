@@ -1,0 +1,2 @@
+f73bf0493c6a4d65076f4799f2c3f31aa80621ae7739eb4a187ba9f46dafd88e  data/raw/nass/qs.animals_products_20261121.txt.gz
+ac11a9b1758a376d11b1ebc3f56949a9db6b8bbe126a1cda19dffab205613462  qs.crops_20261121.txt.gz
