@@ -112,6 +112,15 @@
 			</div>
 		</section>
 
+		<section class="mt-10" aria-labelledby="reuse">
+			<h2 id="reuse" class="scroll-mt-6 text-xl font-semibold">Reusing the map</h2>
+			<p class="mt-3 max-w-2xl leading-relaxed">
+				The code is under the MIT License. Text and data files made for this site are under Creative
+				Commons Attribution 4.0, which allows copying and adapting with credit. Each source dataset
+				keeps its own terms, and the <a class={LINK} href="{base}/sources/">Sources</a> page lists them.
+			</p>
+		</section>
+
 		<section class="mt-10" aria-labelledby="contact">
 			<h2 id="contact" class="scroll-mt-6 text-xl font-semibold">Corrections and contact</h2>
 			<p class="mt-3 max-w-2xl leading-relaxed">

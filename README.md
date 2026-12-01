@@ -63,7 +63,12 @@ Some raw files are too large for the repository, some agencies refuse automated 
 - Names of people, phone numbers, and mailing addresses in the source files are left out.
 - Copy is documentary: it states what the records show and leaves conclusions to the reader.
 
+## License
+
+- Code: the MIT License, in `LICENSE`.
+- Text, documents, and the data files that the pipeline builds: Creative Commons Attribution 4.0, described in `LICENSE-CONTENT.md`.
+- Source files in `data/raw/`: the terms of each publisher. `data/sources.json` and the Sources page name them, and most are public domain works of the United States government.
+
 ## Before publishing
 
 - Set `url` in `src/lib/config/site.ts`. Until then the sitemap is written empty and pages carry no canonical link.
-- Choose a license for the code and state the terms of each dataset.
